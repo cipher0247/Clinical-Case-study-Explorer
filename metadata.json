@@ -1,0 +1,8 @@
+{
+  "name": "AI Edge Computing: Clinical Case Study Explorer",
+  "description": "Interactive educational simulator exploring on-device clinical edge analytics across pulse oximetry, blood pressure monitoring, and body composition sensing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
